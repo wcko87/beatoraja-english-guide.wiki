@@ -26,13 +26,15 @@ Note that we also use BMS to refer to related formats like .bme, .bml, .bmson an
 
 BMS supports multiple play modes corresponding to the amount of keys, including:
 
-- 7KEYS (mechanics based on beatmania IIDX)
+- 7KEYS (mechanics based on beatmania IIDX) - [[Video1]](https://youtu.be/haIretjlcXM) [[Video2]](https://youtu.be/EW4tv3mcQ-I) [[Video3]](https://youtu.be/fanVi1QTCVo)
 - 5KEYS (mechanics based on 5key beatmania)
-- 9KEYS (mechanics based on pop'n music. often we use the .pms extension for 9KEYS charts instead)
-- 14KEYS (mechanics based on IIDX double play)
+- 9KEYS (mechanics based on pop'n music. often we use the .pms extension for 9KEYS charts instead) - [[Video]](https://youtu.be/4XeD9QuLS9o)
+- 14KEYS (mechanics based on IIDX double play) - [[Video]](https://youtu.be/33LKGikfR7A?t=1878)
 - 10KEYS (5key double play)
-- 24KEYS (mechanics based on keyboardmania)
-- 48KEYS (24KEYS double play)
+- 24KEYS (mechanics based on keyboardmania) - [[Video]](https://youtu.be/iUqWPiloV7k)
+- 48KEYS (24KEYS double play) - [[Video]](https://clips.twitch.tv/SuaveSolidCheesecakeResidentSleeper)
+
+(Click on the links for video examples of the playmodes)
 
 7KEYS is the most common play mode in BMS.
 One advantage of the BMS file format is that it is human-readable and relatively easy to work with. This makes it possible to edit charts manually in a text editor, and also relatively easy to write a parser for the BMS file format.
