@@ -13,30 +13,27 @@ This file format was devised by Urao Yane in 1998. ([Original BMS Spec](http://b
 In a [rhythm game](https://en.wikipedia.org/wiki/Rhythm_game), the player presses buttons in accordance with the music. The song refers to the music itself that plays, while the chart for the song is the "gameplay" - i.e. the sequence of buttons you have to press when you play the song in game. Refer to [BMS Charting](#bms-charting) for what a chart for a song looks like.
 
 ![bmsdance - ESA Winter 2020](https://user-images.githubusercontent.com/27341392/74804639-d9cb7c00-52ae-11ea-9650-417ed5088e4e.gif)
-(Image credit: Chazoshtare @ ESA Winter 2020)
+(Image credit: [Chazoshtare @ ESA Winter 2020](https://clips.twitch.tv/AmericanPoorGarlicWow))
 
 But a `.bms` chart is just a sequence of notes in a file. To play the charts, you use a [BMS Player](#what-is-a-bms-player) like Lunatic Rave 2 or beatoraja. Simply put, a BMS player is the game. It reads the chart files, and challenges you to clear the song.
 
-(Note: BMS is technically a file format, but sometimes we just refer to the game as "BMS")
-
-Here is a video example:
-https://www.youtube.com/watch?v=EW4tv3mcQ-I
-
 Note that we also use BMS to refer to related formats like .bme, .bml, .bmson and .pms.
+
+While BMS is technically a file format, we sometimes just refer to the game as "BMS" (or PMS for 9Keys).
 
 BMS supports multiple play modes corresponding to the amount of keys, including:
 
-- 7KEYS (mechanics based on beatmania IIDX) - [[Video1]](https://youtu.be/haIretjlcXM) [[Video2]](https://youtu.be/EW4tv3mcQ-I) [[Video3]](https://youtu.be/fanVi1QTCVo)
-- 5KEYS (mechanics based on 5key beatmania)
-- 9KEYS (mechanics based on pop'n music. often we use the .pms extension for 9KEYS charts instead) - [[Video]](https://youtu.be/4XeD9QuLS9o)
-- 14KEYS (mechanics based on IIDX double play) - [[Video]](https://youtu.be/33LKGikfR7A?t=1878)
-- 10KEYS (5key double play)
-- 24KEYS (mechanics based on keyboardmania) - [[Video]](https://youtu.be/iUqWPiloV7k)
-- 48KEYS (24KEYS double play) - [[Video]](https://clips.twitch.tv/SuaveSolidCheesecakeResidentSleeper)
+- **7Keys** (mechanics based on beatmania IIDX) - [[Video1]](https://youtu.be/haIretjlcXM) [[Video2]](https://youtu.be/EW4tv3mcQ-I) [[Video3]](https://youtu.be/fanVi1QTCVo)
+- **5Keys** (mechanics based on 5key beatmania)
+- **9Keys** (mechanics based on pop'n music. often we use the .pms extension for 9KEYS charts instead) - [[Video]](https://youtu.be/4XeD9QuLS9o)
+- **14Keys** (mechanics based on IIDX double play) - [[Video]](https://youtu.be/33LKGikfR7A?t=1878)
+- **10Keys** (5key double play)
+- **24Keys** (mechanics based on keyboardmania) - [[Video]](https://youtu.be/iUqWPiloV7k)
+- **48Keys** (24KEYS double play) - [[Video]](https://clips.twitch.tv/SuaveSolidCheesecakeResidentSleeper)
 
 (Click on the links for video examples of the playmodes)
 
-7KEYS is the most common play mode in BMS.
+7Keys is the most common play mode in BMS.
 One advantage of the BMS file format is that it is human-readable and relatively easy to work with. This makes it possible to edit charts manually in a text editor, and also relatively easy to write a parser for the BMS file format.
 
 ## BMS Music
