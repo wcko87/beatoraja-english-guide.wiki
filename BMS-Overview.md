@@ -126,7 +126,7 @@ Some BMS events are only held once, while some are part of a series. This sectio
 - [**BMS of Fighters**](https://www.bmsoffighters.net/)
     - Team-based BMS event (each team produces between 2 and 4 BMS works).
     - Held annually, usually in the last quarter of the year. First held in 2004.
-    - Event name varies by year. BOF2004-BOF2013, G2R2014, BOFU2015-BOFU2017, G2R2018, BOFXV, BOFXVI
+    - Event name varies by year. BOF2004-BOF2013, G2R2014, BOFU2015-BOFU2017, G2R2018, BOFXV, BOFXVI, BOFXVII, BOF:ET
     - After each BOF event (since 2009), songs are specially selected be included in [GroundbreakinG](https://gdbg.tv/), a compilation album for the event. These albums are available for free download, and feature long or remastered versions of the selected songs by the artists themselves.
 
 - [**PABAT! 20XX seasons**](http://k-bms.com/)
