@@ -50,6 +50,7 @@ Listed in no particular order.
 - [**Simple Play**](#simple-play) (Play skin)
 - [**Wide 24Keys**](#wide-24keys) (Play skin)
 - [**GenericTheme**](#generictheme) (Play skin)
+- [**Rogan Play**](#rogan-play) (Play skin)
 - [**Rogan**](#rogan) (Result/Decide)
 - [**Blanket**](#blanket) (Result)
 - [**RESULT SIMPLE FM**](#result-simple-fm) (Result)
@@ -382,6 +383,24 @@ Tweet: https://twitter.com/39mogura/status/1405164692855685126
 ![](https://pbs.twimg.com/media/EzQuHlBVkAsV8js?format=jpg&name=small)
 
 ![](https://pbs.twimg.com/media/E-l-kajVcAAKATU?format=jpg&name=small)
+
+------------------------
+## Rogan Play
+Supports:
+- Play (7Keys)
+
+An easy to read skin with large text. Has the option of having lanes in the center.
+
+DL: https://twitter.com/4228_r/status/1534356736966115329
+
+Video: https://twitter.com/4228_r/status/1534598937629274112
+
+![](https://pbs.twimg.com/media/FUsgETRWUAEpvyA?format=jpg&name=small)
+
+![](https://pbs.twimg.com/media/FUsgDU9VsAAaxE5?format=jpg&name=small)
+
+![](https://pbs.twimg.com/media/FUsgE3UXEAATdYJ?format=jpg&name=small)
+
 
 ------------------------
 ## Rogan
