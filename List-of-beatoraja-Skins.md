@@ -44,8 +44,8 @@ Listed in no particular order.
   - [**"Glass Style" Result Skin**](#glass-style-result-skin) (Result)
 - [**Project Shoko**](#project-shoko) (Music Select/Decide/Result)
 - [**LITONE5**](#litone5) (All in one)
-- [**Unnamed skin by Fez_ike (自作beatorajaスキン)**](#unnamed-skin-by-fez_ike-自作beatorajaスキン) (All in one)
-- [**Unnamed skin 2 by Fez_ike**](#unnamed-skin-2-by-fez_ike) (Music Select)
+- [**FZ-Skin**](#fz-skin) (All in one)
+- [**FLATS**](#flats) (Music Select)
 - [**m-select**](#m-select) (Music Select / All in one)
 - [**Simple Play**](#simple-play) (Play skin)
 - [**Wide 24Keys**](#wide-24keys) (Play skin)
@@ -275,7 +275,7 @@ DL: https://desout2.tk/litone5-beatoraja/
 ![](https://desout2.tk/wp-content/themes/desout2/images/beatoraja-litone5-0.9-preview3.jpg)
 
 ------------------------
-## Unnamed skin by Fez_ike (自作beatorajaスキン)
+## FZ-Skin
 Supports:
 - Music Select
 - Decide
@@ -283,28 +283,25 @@ Supports:
 - Play (5Keys, 7Keys, 9Keys, 10Keys, 14Keys)
 - Course Result
 
-Note: literally translates to "self-made beatoraja skin".
+A basic skin by fez_ike that covers almost all relevant screens and keymodes.
 
-Similar to Brook, this skin also covers all bases.
+DL: https://fezikedifficulty.futene.net/skin.html
 
-DL: https://drive.google.com/drive/u/0/folders/1fiKcwXvOeCf7UvAmwoejyjbK9IIBvAV9
-
-Creator's Website: http://fezikedifficulty.futene.net/
-
-Video:
-https://youtu.be/_aA6KgpepcU
+Video:https://youtu.be/_aA6KgpepcU
 
 
 ![](https://img.youtube.com/vi/_aA6KgpepcU/maxresdefault.jpg)
 
 ------------------------
-## Unnamed skin 2 by Fez_ike
+## FLATS
 Support:
 - Music Select
 
-Only supports music select at the moment.
+A basic skin by fez_ike.
 
-DL: https://twitter.com/Fez_ike/status/1366040919384813574
+DL: https://fezikedifficulty.futene.net/skin.html
+
+Tweet: https://twitter.com/Fez_ike/status/1366040919384813574
 
 ![](https://pbs.twimg.com/media/EvUl0X9VcAMDBmh?format=jpg&name=small)
 
