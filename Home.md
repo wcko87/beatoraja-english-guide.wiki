@@ -18,6 +18,20 @@ Another popular BMS player is Lunatic Rave 2 (LR2). Most of this guide is for be
 Note that judge timings and gauges in beatoraja differ slightly from LR2. There a version of beatoraja that has been modified to use LR2 judge timings and gauge (but it does not support beatoraja's internet rankings). It can be found [here](https://github.com/wcko87/lr2oraja).
 
 ----------
+### Page Contents
+- [Getting Started with beatoraja](#getting-started-with-beatoraja)
+    - [Setting up beatoraja without Installing Java](#setting-up-beatoraja-without-installing-java)
+    - [Setting up beatoraja with Java](#setting-up-beatoraja-with-java)
+- [Locale Issues / Locale Fix](#locale-fix)
+- [beatoraja Settings/Options](#beatoraja-settingsoptions)
+    - [Downloading Songs and Skins](#downloading-songs-and-skins)
+    - [Before Starting the Game](#in-the-configuration-screen-before-starting-the-game)
+    - [In-game Options](#options-in-the-music-select-screen-in-game)
+    - [Settings while playing a song](#settings-while-playing-a-song)
+- [How to Navigate Menus](#how-to-navigate-menus)
+- [Tips for Beginner Players](#tips-for-beginner-players)
+
+----------
 # Getting Started with beatoraja
 
 This is a step-by-step guide that explains how to set up beatoraja properly, with the UTF-8 fix applied. We apply the UTF-8 fix now to avoid [potential locale-related issues](#locale-fix) later on.
@@ -125,7 +139,7 @@ There should be no more crashes / issues after that.
 
 
 ----------
-# Configuring Beatoraja
+# beatoraja Settings/Options
 
 This covers some of the more important things to configure when first starting the game. Refer to [beatoraja Configuration](Configuration) for more detailed information on what you can configure in beatoraja.
 
@@ -153,7 +167,7 @@ Most of the settings under `Play Option` can be configured after you started the
 - If you play on the P2 side (turntable on right), you can switch to P2 in the skin settings.
 
 
-### Configuration in the Music Select Screen (after starting the game):
+### Options in the Music Select Screen (in-game):
 
 **[Key Config]** Press 6 on the keyboard to open key config.
 - Note: You also need to bind your controller turntable in the key config.
@@ -165,7 +179,7 @@ Most of the settings under `Play Option` can be configured after you started the
 
 Check the [Music Select](Music-Select) page to find out what else you can do in this screen.
 
-### Configuration while Playing a Song:
+### Settings while Playing a Song:
 
 **[Scroll Speed and Lane Cover]** Before the song starts, the game gives you some time to adjust your scroll speed settings.
 - Double-tap START to turn on the SUDDEN+ lanecover
