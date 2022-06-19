@@ -233,10 +233,12 @@ These tables generally contains songs up to around 2013. There were a few songs 
 
 ### [Normal table (☆)](http://www.ribbit.xyz/bms/tables/normal.html)
 - Levels rated from ☆1-☆12. Covers the "IIDX" level range.
-- ☆12 correspons to the easiest 12s in IIDX. Anything harder than the easiest 12s is in the insane scale.
+- ☆12 corresponds to the easiest 12s in IIDX. Anything harder than the easiest 12s is in the insane scale.
+- Called "通常難易度表" in game.
 
 ### [Insane table (★)](http://www.ribbit.xyz/bms/tables/insane.html)
 - Levels rated from ★1-★25. These 25 levels subdivide the level "12" in the IIDX level range.
+- Called "発狂BMS難易度表" in game.
 
 ### [Overjoy table (★★)](http://lr2.sakura.ne.jp/overjoy.php)
 - Levels rated from ★★1-★★7. ★★1 corresponds to ★21 and ★★5 corresponds to ★25.
@@ -246,9 +248,11 @@ Generally has songs up to 2018 / early 2019.
 
 ### [Normal2 table (▽)](https://bmsnormal2.syuriken.jp/table.html)
 - Similar to the Normal table, but contains more recent songs, and is more frequently updated. Songs rated from ▽1-▽12.
+- Called "第2通常難易度表" in game. Look for "第2" if you can't read Japanese. The Normal 2 table is the one with the unfilled triangles ▽ in the difficulty levels.
 
 ### [Insane2 table (▼)](https://bmsnormal2.syuriken.jp/table_insane.html)
 - Similar to the Insane table, but contains more recent songs, and is more frequently updated. Songs rated from ▼0-▼25.
+- Called "第2発狂難易度表" in game. Look for "第2" if you can't read Japanese. The Insane 2 table is the one with the filled triangles ▼ in the difficulty levels.
 
 Alternative link (with more songs but without the dan courses) [Normal2](http://rattoto10.jounin.jp/table.html) [Insane2](http://rattoto10.jounin.jp/table_insane.html)
 
