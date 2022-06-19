@@ -248,11 +248,11 @@ Generally has songs up to 2018 / early 2019.
 
 ### [Normal2 table (▽)](https://bmsnormal2.syuriken.jp/table.html)
 - Similar to the Normal table, but contains more recent songs, and is more frequently updated. Songs rated from ▽1-▽12.
-- Called "第2通常難易度表" in game. Look for "第2" if you can't read Japanese. The Normal 2 table is the one with the unfilled triangles ▽ in the difficulty levels.
+- Called "第2通常難易度" in game. Look for "第2" if you can't read Japanese. The Normal 2 table is the one with the unfilled triangles ▽ in the difficulty levels.
 
 ### [Insane2 table (▼)](https://bmsnormal2.syuriken.jp/table_insane.html)
 - Similar to the Insane table, but contains more recent songs, and is more frequently updated. Songs rated from ▼0-▼25.
-- Called "第2発狂難易度表" in game. Look for "第2" if you can't read Japanese. The Insane 2 table is the one with the filled triangles ▼ in the difficulty levels.
+- Called "第2発狂難易度" in game. Look for "第2" if you can't read Japanese. The Insane 2 table is the one with the filled triangles ▼ in the difficulty levels.
 
 Alternative link (with more songs but without the dan courses) [Normal2](http://rattoto10.jounin.jp/table.html) [Insane2](http://rattoto10.jounin.jp/table_insane.html)
 
