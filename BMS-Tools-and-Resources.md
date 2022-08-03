@@ -27,7 +27,7 @@ There are about a hundred BMS players in existence, though only a few are common
 
 ### Lunatic Rave 2
 - Legacy BMS player (2008) that is still being used by a significant proportion of the community.
-- Mainly still in use as it is linked to [LR2IR](#lr2ir), the most populated internet ranking for BMS.
+- Mainly still in use as it is linked to [LR2IR](#website-lr2ir), the most populated internet ranking for BMS.
 - Has stopped receiving updates since a long time ago.
 
 There are also [BMS Preview Tools](#bms-preview-tools) which can be used to preview a BMS, but can't be used to actually play them.
