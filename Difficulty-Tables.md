@@ -195,7 +195,7 @@ Covers levels in the range ☆11-★19.
 
 #### Standard tables:
 - The [Satellite table](#satellite-and-stella-tables-recommended) is recommended, as it is the most actively updated table, containing the latest songs. However, this table is also notorious for having a low tolerance for variety in charting styles. The Satellite table is mainly good for practice on density charts.
-- Alternative tables: [Insane1](#old-normal--insane-tables) (generally year ≤2013), [Insane2](#new-normal--insane-tables) (generally year ≤2016)
+- Alternative tables: [Insane1](#old-normal--insane-tables) (generally year ≤2013), [Insane2](#new-normal--insane-tables)
 
 #### Variety tables:
 - [Hex's BMS Database](#hexs-insane-chart-collections-recommended) is highly recommended, as it rates a HUGE amount of charts. This is a good table to have if you are downloading random event packs or random sabuns and playing them, as there is a high chance that those charts are listed (and rated) in the table.
@@ -206,7 +206,7 @@ Covers levels in the range ★20 and up.
 
 #### Standard tables:
 - [Stella table](#satellite-and-stella-tables-recommended) (Most actively updated table with the latest songs. Mainly good for practice on density charts. Not that great for variety.)
-- Alternative tables: [Insane1 & Overjoy](#old-normal--insane-tables) (year ≤2013), [Insane2](#new-normal--insane-tables) (year ≤2016)
+- Alternative tables: [Insane1 & Overjoy](#old-normal--insane-tables) (year ≤2013), [Insane2](#new-normal--insane-tables)
 
 #### Variety tables:
 - See [Variety tables](#variety-tables) for the insane range. The same tables are highly recommended for people playing in this difficulty range.
@@ -244,7 +244,7 @@ These tables generally contains songs up to around 2013. There were a few songs 
 - Levels rated from ★★1-★★7. ★★1 corresponds to ★21 and ★★5 corresponds to ★25.
 
 ## New Normal / Insane Tables
-Generally has songs up to 2018 / early 2019.
+Generally has songs up to 2018 / early 2019. Recently started updating again with new songs (as of 2022).
 
 ### [Normal2 table (▽)](https://bmsnormal2.syuriken.jp/table.html)
 - Similar to the Normal table, but contains more recent songs, and is more frequently updated. Songs rated from ▽1-▽12.
