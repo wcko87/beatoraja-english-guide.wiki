@@ -329,10 +329,22 @@ Modern difficulty table containing normal scale songs from the most recent event
 - Similar to the BMS Sabun Uploader table, but for the [Stella Uploader](https://stellabms.xyz/uploader) instead.
 - Not to be confused with the Stella table. The Stella Uploader is not restricted to Stella-level charts. Stella charts are not necessarily on the Stella Uploader either. They are completely separate entities despite having similar names.
 
-## Other Types of Tables
+## Scratch Tables
+Scratch charts are charts where the [bulk of the difficulty comes from scratch](http://www.ribbit.xyz/bms/score/view?md5=5aedf9dc1425b691e779b4a7c90e77e1) (as opposed to dense notes).
+
+### [Scramble Table (RECOMMENDED)](https://egret9.github.io/Scramble/)
+- New scratch table set up by EGRET. containing many recent and high quality scratch charts/songs.
+- Includes dan courses (Scramble Skill Simulator) for scratch.
 
 ### [Scratch (sara) table (◎)](http://minddnim.web.fc2.com/sara/3rd_hard/bms_sara_3rd_hard.html)
 - For scratch charts.
 
-### [LN (long note) table (◆)](http://flowermaster.web.fc2.com/lrnanido/gla/LN.html)
+## LN (Long Note) Tables
+LN charts focus primarily on [complex long note patterns](http://www.ribbit.xyz/bms/score/view?md5=7c1f3e46b2a3e66fab1b6af9c0f7cce1) rather than simply being dense in regular notes.
+
+### [Luminous (RECOMMENDED)](https://ladymade-star.github.io/luminous/table.html)
+- New LN table set up by ladymade-star, containing many recent and high quality LN charts.
+- [About page for the Luminous table](https://ladymade-star.github.io/luminous/)
+
+### [LN table (◆)](http://flowermaster.web.fc2.com/lrnanido/gla/LN.html)
 - For LN charts. Not frequently updated.
