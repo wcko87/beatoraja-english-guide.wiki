@@ -343,7 +343,7 @@ Scratch charts are charts where the [bulk of the difficulty comes from scratch](
 LN charts focus primarily on [complex long note patterns](http://www.ribbit.xyz/bms/score/view?md5=7c1f3e46b2a3e66fab1b6af9c0f7cce1) rather than simply being dense in regular notes.
 
 ### [Luminous (RECOMMENDED)](https://ladymade-star.github.io/luminous/table.html)
-- NOTE: This table is currently down, please use this [temporary mirror](https://wcko87.github.io/luminous-mirror/) in the meantime.
+- **NOTE:** This table is currently down, please use this [temporary mirror](https://wcko87.github.io/luminous-mirror/) in the meantime.
 - New LN table set up by ladymade-star, containing many recent and high quality LN charts.
 - [About page for the Luminous table](https://ladymade-star.github.io/luminous/)
 
