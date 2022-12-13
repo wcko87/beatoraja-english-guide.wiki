@@ -1,5 +1,5 @@
 ### Guide Pages
-#### [**Home**](Home)
+#### [**Home**](wiki/Home)
 #### [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 #### [**Discussion**](https://github.com/wcko87/beatoraja-english-guide/discussions)
 
