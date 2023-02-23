@@ -43,6 +43,7 @@ Listed in no particular order.
 - [**SocialSkin**](#socialskin) (All in one)
   - [**"Glass Style" Result Skin**](#glass-style-result-skin) (Result)
 - [**Project Shoko**](#project-shoko) (Music Select/Decide/Result)
+- [**Luxe Flat**](#luxe-flat) (Music Select/Decide)
 - [**LITONE5**](#litone5) (All in one)
 - [**FZ-Skin**](#fz-skin) (All in one)
 - [**FLATS**](#flats) (Music Select)
@@ -249,6 +250,27 @@ Github: https://github.com/dj-shoko/Project-Shoko
 ![](https://raw.githubusercontent.com/dj-shoko/Project-Shoko/main/screenshots/Decide.png)
 
 ![](https://raw.githubusercontent.com/dj-shoko/Project-Shoko/main/screenshots/Result2P.png)
+
+
+------------------------
+## Luxe Flat
+Supports:
+- Music Select
+- Decide
+
+1080p Music Select/Decide skin with useful features like being able to configure replays in-game.
+
+Download: https://note.com/egret_sb/n/nf49aeb476f55
+
+Twitter: https://twitter.com/EGRET_2dx/status/1625530785498546179
+
+Video: https://youtu.be/YjAhydNw22g
+
+![](https://pbs.twimg.com/media/Fo8LIk-aQAEdDVK?format=jpg&name=small)
+
+![](https://pbs.twimg.com/media/Fo8LNLxaIAAw5RF?format=jpg&name=small)
+
+![](https://pbs.twimg.com/media/Fo8LJspaAAEBs2H?format=jpg&name=small)
 
 
 ------------------------
