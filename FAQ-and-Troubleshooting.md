@@ -1,4 +1,4 @@
-You might want to use Ctrl+F to search for keywords related to your question.
+You might want to use Ctrl+F to search for keywords related to your question. You can also ask on the [Discussions Page](https://github.com/wcko87/beatoraja-english-guide/discussions) or [Discord](https://discord.gg/cRAN9YgTHQ).
 
 Contents:
 - [General Frequently Asked Questions](#general-frequently-asked-questions)
