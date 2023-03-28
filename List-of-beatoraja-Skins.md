@@ -168,7 +168,7 @@ Not to be confused with the [EndlessCirculation LR2 skin](#endlesscirculation-pa
 
 TYPE-S is an alternate version of the TYPE-M result screen. The download contains only a result screen skin, and replaces the result screen in the TYPE-M folder.
 
-DL (TYPE-M, full skin): https://kaidou0912.hatenablog.com/entry/2022/02/04/194448
+DL (TYPE-M, full skin): https://kaidou0912.hatenablog.com/entry/2022/11/04/105007
 
 DL (TYPE-S, result only): https://kaidou0912.hatenablog.com/entry/2021/09/12/022844
 
