@@ -246,11 +246,11 @@ These tables generally contains songs up to around 2013. There were a few songs 
 ## New Normal / Insane Tables
 Generally has songs up to 2018 / early 2019. Recently started updating again with new songs (as of 2022).
 
-### [Normal2 table (▽)](https://bmsnormal2.syuriken.jp/table.html)
+### [Normal2 table (▽)](https://rattoto10.jounin.jp/table.html)
 - Similar to the Normal table, but contains more recent songs, and is more frequently updated. Songs rated from ▽1-▽12.
 - Called "第2通常難易度" in game. Look for "第2" if you can't read Japanese. The Normal 2 table is the one with the unfilled triangles ▽ in the difficulty levels.
 
-### [Insane2 table (▼)](https://bmsnormal2.syuriken.jp/table_insane.html)
+### [Insane2 table (▼)](https://rattoto10.jounin.jp/table_insane.html)
 - Similar to the Insane table, but contains more recent songs, and is more frequently updated. Songs rated from ▼0-▼25.
 - Called "第2発狂難易度" in game. Look for "第2" if you can't read Japanese. The Insane 2 table is the one with the filled triangles ▼ in the difficulty levels.
 
