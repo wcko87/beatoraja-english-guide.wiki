@@ -297,7 +297,7 @@ EXPAND JUDGE is a little unique. If you toggle EXPAND JUDGE in game during music
 ----------
 ## Music Select Song Wheel Scroll Speed
 
-If you find the song wheel (music select) to be scrolling too slowly or too quickly, this can be adjusted in the beatoraja config, under the `Input` tab.
+If you find the song wheel (music select) to be scrolling too slowly or too quickly, this can be adjusted in the beatoraja config, under the `Music Select` tab.
 In a typical menu scroll, pressing down the up/down key initially scrolls you up/down by one option. After a slight delay, the menu will start auto-scrolling as you continue holding down the key.
 
 #### In config menu
