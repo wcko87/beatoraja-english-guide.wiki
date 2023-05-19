@@ -346,7 +346,10 @@ Tweet: https://twitter.com/mnpyprrn/status/1351877923649712129
 Update History: [Twitter - beatoraja用選曲スキン by @mnpyprrn](https://twitter.com/search?q=beatoraja%E7%94%A8%E9%81%B8%E6%9B%B2%E3%82%B9%E3%82%AD%E3%83%B3%20(from%3A%40mnpyprrn)&src=typed_query&f=live)
 
 ![](https://pbs.twimg.com/media/EsLVzaEUYAUJXZO?format=jpg&name=small)
+
 ![](https://pbs.twimg.com/media/Ep2bo_0WMAE6rT8?format=jpg&name=small)
+
+![](https://pbs.twimg.com/media/Fv17aQfaQAAQ41L?format=jpg&name=small)
 
 ------------------------
 ## Simple Play
