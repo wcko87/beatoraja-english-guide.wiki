@@ -113,7 +113,7 @@ While composers can release their BMS's on their own, this is not often done. In
 
 Aside from large events like BMS of Fighters, there are many other smaller events happening throughout the year (rough estimate: around 10 BMS events per year, with smaller events usually having around 20 to 100+ song submissions).
 
-- A list of past and upcoming BMS events can be found here: [BMS event schedule](https://hitkey.nekokan.dyndns.info/bmsevt.htm#ALL)
+- A list of past and upcoming BMS events can be found here: [BMS event schedule](https://bms.ms/bmsevtalt/#ALL)
 - Information on downloading BMS event packs can be found here: [Downloading Event Packs](Downloading-Songs#event-packs)
 
 A BMS event usually has two main phases: the **registration phase** and the **impression phase**.
@@ -121,7 +121,7 @@ The registration phase is the time window for BMS creators to submit their songs
 After the impression period, the results/scores of the submissions are tallied. What happens at this stage depends on the nature of the event. Some events announce winners, while others don't.
 
 ### Recurring BMS Events
-Some BMS events are only held once, while some are part of a series. This section gives a rough overview of some of the recurring BMS events. Only a few of these recurring events (e.g. BMS of Fighters, PABAT!, Mumei / A-1 ClimaX) occur consistently every year. Refer to the [BMS event schedule](https://hitkey.nekokan.dyndns.info/bmsevt.htm#ALL) for the webpages corresponding to these events.
+Some BMS events are only held once, while some are part of a series. This section gives a rough overview of some of the recurring BMS events. Only a few of these recurring events (e.g. BMS of Fighters, PABAT!, Mumei / A-1 ClimaX) occur consistently every year. Refer to the [BMS event schedule](https://bms.ms/bmsevtalt/#ALL) for the webpages corresponding to these events.
 
 - [**BMS of Fighters**](https://www.bmsoffighters.net/)
     - Team-based BMS event (each team produces between 2 and 4 BMS works).
