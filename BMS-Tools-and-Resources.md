@@ -36,7 +36,7 @@ There are also [BMS Preview Tools](#bms-preview-tools) which can be used to prev
 # BMS Event (and related) Websites
 Websites related to the hosting of BMS events. [What is a BMS Event?](BMS-Overview#bms-events)
 
-### [BMS Event Schedule](https://hitkey.nekokan.dyndns.info/bmsevt.htm#ALL)
+### [BMS Event Schedule](https://bms.ms/bmsevtalt/#ALL)
 
 ### [The BMS of Fighters Terminal](https://www.bmsoffighters.net/)
 A hub for the BMS of Fighters series of events.
@@ -118,7 +118,7 @@ See:
 ----------------
 # Lists of Things
 
-### [List / Schedule of BMS Events](https://hitkey.nekokan.dyndns.info/bmsevt.htm#ALL)
+### [List / Schedule of BMS Events](https://bms.ms/bmsevtalt/#ALL)
 - See: [What is a BMS Event?](BMS-Overview#bms-events)
 - This schedule contains not only BMS events (which are meant for composers), but also [sabun](Downloading-Songs#downloading-songs-and-sabuns) events and BGA events.
 
