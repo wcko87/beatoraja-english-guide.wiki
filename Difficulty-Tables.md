@@ -22,6 +22,7 @@ The difficulty levels of the standard scales can be roughly divided into three b
 ### Normal Range 　　 (levels ☆1 to ☆12)
 - Video references for some difficulty levels in this range: 
   - ☆1 - [**2anyFirst** [7-tutorial]](https://www.youtube.com/watch?v=8RKgVOEJi74)
+  - ☆5 - [**緋音月** [SP NORMAL]](https://www.youtube.com/watch?v=DeXWIXsNBPY)  (video also includes ☆8, ☆11, ★3 charts)
   - ☆7 - [**Re/Im** (Hyper)](https://www.youtube.com/watch?v=TADVgnPHM1M)
   - ☆10 - [**点、線、面、立体** [ANOTHER]](https://www.youtube.com/watch?v=OWwusbodvuU)
 ### Insane Range 　　 (levels ★1 to ★20)
