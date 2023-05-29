@@ -8,7 +8,7 @@ This list is organized by the settings you can configure. How and where you can 
 ----------
 ## Key Config
 
-#### During music select
+#### In the music select screen:
 Key config is done by pressing `6` on your keyboard during music select. Keys are configured separately for each play mode (5K, 7K, 9K etc).
 
 
@@ -35,13 +35,13 @@ Most controllers allow you to switch between the two input modes. Analog mode is
 
 **Note:** The Analog Scratch setting must be set separately for each keymode (5Keys, 7Keys, 14Keys etc).
 
-#### In config menu
+#### In the config window:
 Under the `Input` tab.
 
 ----------
 ## Adding and Updating Song Folders in beatoraja
 
-#### In config menu
+#### In the config window:
 Go to the `Resources` tab to add your BMS song folders. (add them under BMS Path, not Table URL!)
 
 If you want to refresh the songs within a folder, the fastest way to do so is to hover over a song folder in game (during [music select](Music-Select)) and press F2. This refreshes the selected song folder.
@@ -71,10 +71,10 @@ Here are the important categories to set a skin for:
 - **RESULT**: The result screen after a song is over.
 - **COURSE RESULT**: The result screen after a course is over.
 
-#### In config menu
+#### In the config window:
 Under the `Skin` tab.
 
-#### During music select
+#### In the music select screen:
 Press F12.
 
 
@@ -84,7 +84,7 @@ beatoraja has four replay slots for each chart. A replay can be manually saved a
 
 Alternatively, you can set beatoraja to automatically save replays under certain conditions.
 
-#### In config menu
+#### In the config window:
 The conditions to automatically save replays in each of the slots 1-4 can be configured under `Play Option`.
 
 Personally, I like to set Replay1 to "Always" (my most recent replay), Replay3 to "Better or same Score" (my best score), and Replay4 to "Better or same Lamp" (my best clear).
@@ -94,13 +94,13 @@ Personally, I like to set Replay1 to "Always" (my most recent replay), Replay3 t
 ## SUDDEN+, HI-SPEED, Green Number
 Explanation of these settings: [Scroll Speed and Green Number](Scroll-Speed-and-Green-Number)
 
-#### In config menu
+#### In the config window:
 These can be configured in the `Play Option` tab.
 
-#### During music select
+#### In the music select screen:
 The green number can be adjusted when holding START+SELECT.
 
-#### During play
+#### During gameplay:
 - Hold START and turn the turntable to adjust the lanecover height.
 - Hold SELECT and turn the turntable to adjust the green number
 - Double-tap START to toggle the SUDDEN+ lanecover.
@@ -118,10 +118,10 @@ Typical offsets are within the ±20ms range, assuming you aren't on a display wi
 
 Note that adjusting offset essentially only accounts for visual delay. Audio offset cannot be changed, as the game is keysounded. (the game can't be expected to play a keysound before you hit the key)
 
-#### In config menu
+#### In the config window:
 In the `Play Option` tab.
 
-#### During music select
+#### In the music select screen:
 Offset can be adjusted when holding START+SELECT.
 
 
@@ -129,10 +129,10 @@ Offset can be adjusted when holding START+SELECT.
 ## Hidden and Lift
 Explanation of these settings: [Hidden and Lift](Scroll-Speed-and-Green-Number#hidden-and-lift)
 
-#### In config menu
+#### In the config window:
 Hidden/lift can be enabled/configured in the `Play Option` tab.
 
-#### During play
+#### During gameplay:
 See: [adjusting your lanecover height](#sudden-hi-speed-green-number)
 
 To adjust the hidden/lift height in-game, double-tap START to turn off SUDDEN+, then use START + turn turntable to adjust the hidden/lift lanecover. (Note: hidden/lift needs to be turned on in the config menu first)
@@ -146,10 +146,10 @@ beatoraja offers multiple modes for long notes.
 - **CN Mode**: Charge Note. Has release timing, long notes count as two notes each; one for the start and one for the release. Long scratch notes (BSS notes) require you to reverse the turntable at the end of the note. Similar to IIDX.
 - **HCN Mode**: Hell Charge Note. Similar to CN mode, except that long notes continue to drain health as long as you do not keep them held.
 
-#### In config menu
+#### In the config window:
 The long note type can be selected in the `Play Option` tab.
 
-#### During music select
+#### In the music select screen:
 Press `3` to toggle the long note type.
 
 Note that on charts with long notes, scores/clears for LN, CN and HCN modes are saved separately. If you do not see any of your scores, you might be on a different mode from your usual.
@@ -197,10 +197,10 @@ DP Random settings:
 
 Note that the random settings on the right side are used only for double play (10K, 14K). The settings on the left side should be used for single play.
 
-#### In config menu
+#### In the config window:
 Random and Gauge settins can be configured in the `Play Option` tab.
 
-#### During music select
+#### In the music select screen:
 Hold START to configure your Random and Gauge settings.
 - Note that there are two Random settings. The one on the right is only used for double play (each side can have a separately-configured random setting).
 
@@ -251,10 +251,10 @@ Bottom Shiftable Gauge Options:
 - This option is to specify the lowest gauge you can shift to with Gauge Auto Shift. Useful if you don't want to flood your music select screen with assist clears.
 
 
-#### In config menu
+#### In the config window:
 These options are available in the `Play Option` tab.
 
-#### During music select
+#### In the music select screen:
 The Gauge Auto Shift option can be changed while holding START+SELECT.
 
 
@@ -284,10 +284,10 @@ Miscellaneous Options (joke options for difficulty)
 
 You get an assist clear instead of your usual clear when you play with assist options on (and scores aren't saved). Miscellaneous options don't affect your scores or clears.
 
-#### In config menu
+#### In the config window:
 These options are available in the `Play Option` tab.
 
-#### During music select
+#### In the music select screen:
 Most of these options can be toggled while holding SELECT.
 
 
@@ -300,7 +300,7 @@ EXPAND JUDGE is a little unique. If you toggle EXPAND JUDGE in game during music
 If you find the song wheel (music select) to be scrolling too slowly or too quickly, this can be adjusted in the beatoraja config, under the `Music Select` tab.
 In a typical menu scroll, pressing down the up/down key initially scrolls you up/down by one option. After a slight delay, the menu will start auto-scrolling as you continue holding down the key.
 
-#### In config menu
+#### In the config window:
 There are two settings corresponding to this:
 - **First song selection list scroll**: This is the amount of delay before the song wheel starts auto-scrolling.
 - **After that**: This is the time interval between options during auto-scrolling.
@@ -313,14 +313,14 @@ If you find it difficult to scroll one song at a time (e.g. you're always oversh
 ----------
 ## Accelerated Skin Loading
 
-#### In config menu
+#### In the config window:
 In the `Other` tab in the config there is an option to `Create (CIM) file for accelerated skin image loading`. Use this for skins to load more quickly.
 
 
 ----------
 ## Audio Settings
 
-#### In config menu
+#### In the config window:
 Setting the Audio Output to PortAudio is generally recommended for lower latency.
 
 
@@ -329,7 +329,7 @@ Setting the Audio Output to PortAudio is generally recommended for lower latency
 
 During autoplay or watching replays, songs can be fast-forwarded or slowed down (See [Hotkeys](Hotkeys#during-autoplay--replay)). In [practice mode](Practice-Mode), songs can be played at an faster or slower speed (frequency).
 
-#### In config menu
+#### In the config window:
 In the `Audio` tab, the `Frequency Option` and `Fast forward` settings offer two possible behaviors for keysounds when a song is played at a different speed.
 - **FREQUENCY** slows down or speeds up each individual keysound.
 - **UNPROCESSED** keeps the keysounds as they are. Fastforwarding thus only means that the keysounds are played at a faster rate. This option is not really recommended as it can make the song sound choppy.
@@ -340,7 +340,7 @@ In the `Audio` tab, the `Frequency Option` and `Fast forward` settings offer two
 
 Some BMS's contain a miss layer, which is an image or animation that plays whenever you miss a note. The duration of the miss layer can be configured in the beatoraja config.
 
-#### In config menu
+#### In the config window:
 The miss layer duration option can be found in the `Video` tab. Set it to 0ms to disable miss layers.
 
 ----------
@@ -348,7 +348,7 @@ The miss layer duration option can be found in the `Video` tab. Set it to 0ms to
 
 - [You can find some sound sets here.](List-of-beatoraja-Skins#sound-sets)
 
-#### In config menu
+#### In the config window:
 There are two ways menu sounds and menu BGM can be configured.
 1. In the `Skin` tab, assign the BGM Path (LR2) and Sound Path (LR2) folders. This allows you to use LR2 sound sets.
 2. In the `Skin` tab, under the category `SKIN SELECT`, assign a sound set from a skin. (As far as I know, no skins support this yet. The sound set included with LITONE5 is set up via the first method.)
@@ -364,7 +364,7 @@ There are two ways menu sounds and menu BGM can be configured.
 
 - Under the "Keys and Tokens" tab, generate an "Access token & secret" for your account (your handle should be specified). Paste the two tokens somewhere, but again, **DO NOT SHARE THEM**. These are your personal tokens.
 
-#### In player/player(playernumber)/config.json
+#### In player/player(playernumber)/config.json:
   
 - Find the `twitterConsumerKey` line (usually at the end of the config.json file).
 
