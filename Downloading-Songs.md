@@ -54,6 +54,13 @@ If the chart you want to play is a default chart (not a sabun), then you'll only
 
 If you want to just get right into playing, there are a few "Starter Packs", to get started with. Starter packs are compilation packs of songs from various BMS events. Starter packs are not necessarily for beginners only. They usually contain songs covering a wide range of difficulties.
 
+We recommend starting with the BMS Starter Pack 2022 and GENOSIDE 2018.
+
+#### [BMS Starter Pack 2022](https://trialgabber.github.io/BMS-Starter-Pack-2022/guide.html)
+- Recommended starter pack with a good selection of songs from 2018-2022. ([Song list and levels](https://trialgabber.github.io/BMS-Starter-Pack-2022/list.html))
+- A good supplement to GENOSIDE 2018 (below) as GENOSIDE 2018 only has songs up to 2017.
+- Also includes additional beginner charts for many songs that didn't originally have them.
+
 #### [GENOSIDE 2018 -BMS StarterPackage 2018-](http://nekokan.dyndns.info/~lobsak/genocide/grade.html)
 - Recommended starter pack with a very good selection of songs.
 - Note: There are two downloads, the original package and the append package. The append package is optional, and contains harder charts, or charts for other play modes (e.g. PMS charts). To use the append package, merge it into the original package's folder.
