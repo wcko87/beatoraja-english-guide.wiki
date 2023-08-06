@@ -62,13 +62,14 @@ We recommend starting with the BMS Starter Pack 2022 and GENOSIDE 2018.
 - Also includes additional beginner charts for many songs that didn't originally have them.
 
 #### [GENOSIDE 2018 -BMS StarterPackage 2018-](http://nekokan.dyndns.info/~lobsak/genocide/grade.html)
-- Recommended starter pack with a very good selection of songs.
+- Recommended starter pack with a very good selection of songs (from 2013-2017).
 - Note: There are two downloads, the original package and the append package. The append package is optional, and contains harder charts, or charts for other play modes (e.g. PMS charts). To use the append package, merge it into the original package's folder.
 - This starter pack contains essentially all the songs required to play all of the GENOSIDE 2018 dan courses.
     - ([What are dan courses?](Difficulty-Tables#what-are-dan-courses))
 
 #### [GENOSIDE -BMS StarterPackage-](http://nekokan.dyndns.info/~lobsak/genoside/)
-- Older version of the GENOSIDE 2018 starter package, containing older well-known BMS songs.
+- Older version of the GENOSIDE 2018 starter package, containing older well-known BMS songs (from 2012 and earlier).
+- Note that this contains a completely seprate set of songs from GENOSIDE 2018.
 
 #### [LUMINOUS](http://l-bms.space/1st/)
 
