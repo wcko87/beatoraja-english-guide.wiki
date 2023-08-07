@@ -59,6 +59,7 @@ We recommend starting with the BMS Starter Pack 2022 and GENOSIDE 2018.
 #### [BMS Starter Pack 2022](https://trialgabber.github.io/BMS-Starter-Pack-2022/guide.html)
 - Recommended starter pack with a good selection of songs from 2018-2022. ([Song list and levels](https://trialgabber.github.io/BMS-Starter-Pack-2022/list.html))
 - A good supplement to GENOSIDE 2018 (below) as GENOSIDE 2018 only has songs up to 2017.
+- **Warning:** the pack is zipped in JP locale. [We recommend using a program like Bandizip to extract it.](#locale-issues-when-opening-zip-files)
 - Also includes additional beginner charts for many songs that didn't originally have them.
 
 #### [GENOSIDE 2018 -BMS StarterPackage 2018-](http://nekokan.dyndns.info/~lobsak/genocide/grade.html)
