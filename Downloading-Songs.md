@@ -171,6 +171,7 @@ One solution (other than changing your PC's locale) is to use [Bandizip](https:/
 
 Note that .7z files do not have locale issues. This refers to the .7z file format, not the 7zip program. You will still face locale issues if you are using 7zip to extract .zip files.
 
+Note that this issue only affects file/folder names, not the contents of the files, So most songs will still play fine as long as you are on UTF-8 mode.
 
 #### Illegal BMS
 
