@@ -40,6 +40,7 @@ Listed in no particular order.
   - [**ModernChicPlay (SCURO)**](#modernchicplay-scuro)
 - [**hij Simple**](#hij-simple) (All in one)
 - [**Milk**](#milk) (All in one)
+- [**EC:FN**](#ecfn) (All in one)
 - [**EndlessCirculation: Type-M / Type-S**](#endlesscirculation-type-m-type-s) (All in one)
 - [**SocialSkin**](#socialskin) (All in one)
   - [**"Glass Style" Result Skin**](#glass-style-result-skin) (Result)
@@ -177,12 +178,36 @@ DL (v2.0): https://drive.google.com/drive/folders/1tJEXztMH3BI05T1MLsI9TC5HXelfj
 ![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/0ddeda86-62b9-4cc2-82f6-0025bd67b215)
 
 ------------------------
+## EC:FN
+Supports:
+- Music Select
+- Decide
+- Result
+- Play (7keys, 14Keys)
+
+Newer skin (2024) made by aoi_psy. All in one. Use this instead of TYPE-M/TYPE-S (below).
+
+**NOTE**: The archive is password protected behind a little puzzle. Also, please read the terms of use for the skin on the download page.
+
+Twitter: https://twitter.com/search?q=(from%3AAoi_psy)%20EC%3AFN&f=live
+
+DL: https://kaidou0912.hatenablog.com/entry/2024/01/28/201152
+
+![image](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kaidou0912/20240128/20240128211351.png)
+
+![image](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kaidou0912/20240128/20240128211341.png)
+
+![image](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kaidou0912/20240128/20240128211449.png)
+
+![image](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kaidou0912/20240128/20240128211819.png)
+
+------------------------
 ## EndlessCirculation: TYPE-M, TYPE-S
 Supports:
 - Music Select
 - Decide
-- Play (7keys)
 - Result
+- Play (7keys)
 
 Made by aoi_psy. TYPE-M was originally just a result screen, it has been expanded to include Play (7keys), Music Select and Decide.
 
