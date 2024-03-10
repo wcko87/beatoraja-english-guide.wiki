@@ -39,6 +39,7 @@ Listed in no particular order.
 - [**ModernChic**](#modernchic) (All in one when including ModernChicPlay)
   - [**ModernChicPlay (SCURO)**](#modernchicplay-scuro)
 - [**hij Simple**](#hij-simple) (All in one)
+- [**Milk**](#milk) (All in one)
 - [**EndlessCirculation: Type-M / Type-S**](#endlesscirculation-type-m-type-s) (All in one)
 - [**SocialSkin**](#socialskin) (All in one)
   - [**"Glass Style" Result Skin**](#glass-style-result-skin) (Result)
@@ -50,6 +51,7 @@ Listed in no particular order.
 - [**m-select**](#m-select) (Music Select / All in one)
 - [**Simple Play**](#simple-play) (Play skin)
 - [**Wide 24Keys**](#wide-24keys) (Play skin)
+- [**CC-Play**](#cc-play) (Play skin)
 - [**GenericTheme**](#generictheme) (Play skin)
 - [**Rogan Play**](#rogan-play) (Play skin)
 - [**Rogan**](#rogan) (Result/Decide)
@@ -57,6 +59,7 @@ Listed in no particular order.
 - [**RESULT SIMPLE FM**](#result-simple-fm) (Result)
   - [**RESULT "NOT" SIMPLE FM**](#result-not-simple-fm) (Result)
 - [**proste gówno**](#proste-gówno) (Result)
+- [**MILLIONDOLLAR**](#milliondollar) (Result)
 - [**Duplex**](#duplex) (Play skin)
 - [**FHD (Double Play) Skin by THULIUM**](#fhd-double-play-skin-by-thulium) (All in one, DP only)
 - [**BeatPop**](#beatpop) (Play skin)
@@ -139,20 +142,39 @@ Supports:
 - Play (7Keys, 14Keys)
 - Result
 
-Made by hij_san
+Made by hij_san.
 
-DL: https://twitter.com/hij_san/status/1352909799759859714
+YouTube: https://youtu.be/IX5D6dLt3cQ?feature=shared
 
-Updates: https://twitter.com/search?q=hij_simple%20from%3Ahij_san&src=typed_query&f=live
+DL: https://drive.google.com/file/d/1Ms0saBfLTnhLL9MxgcQU7GuPOAvpvF1-/view
 
-![](https://pbs.twimg.com/media/EppwRpzUYAI5N_k?format=jpg&name=small)
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/246361e3-bb5b-448d-8a22-47197de7fb06)
 
-![](https://pbs.twimg.com/media/EppwRpwVQAI2xYD?format=jpg&name=small)
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/e735244c-dcf1-43fd-bc0d-f9e0a53f29ba)
 
-![](https://pbs.twimg.com/media/EppwRqKUYAAZDi-?format=jpg&name=small)
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/8c9edbf1-a74e-4bb4-8525-95c3cebf9de5)
 
-![](https://pbs.twimg.com/media/Erb9VOQVQAIMTZC?format=jpg&name=small)
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/51f7da5b-c914-4bc9-bb81-8cf6e4db1c7a)
 
+------------------------
+## Milk
+Supports:
+- Music Select
+- Decide
+- Result
+- Play (5Keys, 7Keys, 9Keys, 10Keys, 14Keys, 24Keys, 48Keys)
+
+All in one 1080p skin by _lua0x. Includes support for 24Keys and 48Keys.
+
+Twitter: https://twitter.com/_lua0x/status/1745749981397721102
+
+DL (v2.0): https://drive.google.com/drive/folders/1tJEXztMH3BI05T1MLsI9TC5HXelfjdEo
+
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/ed8f14a1-e78d-46ea-b9a6-176a9655f6dc)
+
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/227cb38b-5d68-4832-86f9-95c4de21899c)
+
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/0ddeda86-62b9-4cc2-82f6-0025bd67b215)
 
 ------------------------
 ## EndlessCirculation: TYPE-M, TYPE-S
@@ -264,13 +286,13 @@ Download: https://note.com/egret_sb/n/nf49aeb476f55
 
 Twitter: https://twitter.com/EGRET_2dx/status/1625530785498546179
 
-Video: https://youtu.be/YjAhydNw22g
+Video: https://youtu.be/e612GeaNIgI, https://youtu.be/IdKjkFBShSA
 
-![](https://pbs.twimg.com/media/Fo8LIk-aQAEdDVK?format=jpg&name=small)
+![](https://assets.st-note.com/img/1704180282717-4MUMR2TQep.png?width=680)
 
-![](https://pbs.twimg.com/media/Fo8LNLxaIAAw5RF?format=jpg&name=small)
+![](https://assets.st-note.com/img/1704180378044-CJ3LVz0ImJ.png?width=680)
 
-![](https://pbs.twimg.com/media/Fo8LJspaAAEBs2H?format=jpg&name=small)
+![](https://assets.st-note.com/img/1704187988672-21Awn0U7gM.png?width=680)
 
 
 ------------------------
@@ -390,6 +412,21 @@ Update History: [Twitter - beatoraja用キーボード by @mnpyprrn](https://twi
 ![](https://pbs.twimg.com/media/EgGo63HVAAAV2zu?format=jpg&name=small)
 
 ------------------------
+## CC-play
+Supports:
+- Play (5Keys, 7Keys)
+
+A Play Skin by catcraze777 with a focus on easy frame configuration / customization.
+
+DL: https://github.com/catcraze777/ccplay?tab=readme-ov-file
+
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/57507334-ff21-4c89-9ad2-d167426930e9)
+
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/ef16c66e-6b15-47bf-848c-5971e5a5a79f)
+
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/70f12103-6b01-423e-8160-bdde1ce8629f)
+
+------------------------
 ## GenericTheme
 Supports:
 - Play (5Keys, 7Keys)
@@ -484,6 +521,17 @@ A minimal result screen for beatoraja.
 DL: https://marysiamzawka.github.io/2021/05/07/prostegowno.html
 
 ![](https://marysiamzawka.github.io/assets/result/pass.jpg)
+
+------------------------
+## MILLIONDOLLAR
+Supports:
+- Result
+
+Result skin by MA$AKI.
+
+DL: http://masaki-zakki.blog.jp/archives/23942307.html
+
+![](https://livedoor.blogimg.jp/masaki799/imgs/9/d/9dc8167b.png)
 
 ------------------------
 ## Duplex
