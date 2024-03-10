@@ -189,9 +189,11 @@ Newer skin (2024) made by aoi_psy. All in one. Use this instead of TYPE-M/TYPE-S
 
 **NOTE**: The archive is password protected behind a little puzzle. Also, please read the terms of use for the skin on the download page.
 
-Twitter: https://twitter.com/search?q=(from%3AAoi_psy)%20EC%3AFN&f=live
-
 DL: https://kaidou0912.hatenablog.com/entry/2024/01/28/201152
+
+Some potential bugs and how to fix them: https://kaidou0912.hatenablog.com/entry/2024/01/29/010210
+
+Twitter: https://twitter.com/search?q=(from%3AAoi_psy)%20EC%3AFN&f=live
 
 ![image](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kaidou0912/20240128/20240128211351.png)
 
