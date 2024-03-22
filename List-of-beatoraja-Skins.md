@@ -441,7 +441,7 @@ Update History: [Twitter - beatoraja用キーボード by @mnpyprrn](https://twi
 ------------------------
 ## CC-play
 Supports:
-- Play (5Keys, 7Keys)
+- Play (5Keys, 7Keys, 10Keys, 14Keys)
 
 A Play Skin by catcraze777 with a focus on easy frame configuration / customization.
 
@@ -451,7 +451,7 @@ DL: https://github.com/catcraze777/ccplay?tab=readme-ov-file
 
 ![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/ef16c66e-6b15-47bf-848c-5971e5a5a79f)
 
-![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/70f12103-6b01-423e-8160-bdde1ce8629f)
+![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/4102dbf2-c473-45ec-bb8f-e5f52c577b2a)
 
 ------------------------
 ## GenericTheme
