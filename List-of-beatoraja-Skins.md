@@ -53,6 +53,7 @@ Listed in no particular order.
 - [**Simple Play**](#simple-play) (Play skin)
 - [**Wide 24Keys**](#wide-24keys) (Play skin)
 - [**CC-Play**](#cc-play) (Play skin)
+- [**Rm-skin**](#rm-skin) (Play skin)
 - [**GenericTheme**](#generictheme) (Play skin)
 - [**Rogan Play**](#rogan-play) (Play skin)
 - [**Rogan**](#rogan) (Result/Decide)
@@ -447,11 +448,36 @@ A Play Skin by catcraze777 with a focus on easy frame configuration / customizat
 
 DL: https://github.com/catcraze777/ccplay?tab=readme-ov-file
 
-![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/57507334-ff21-4c89-9ad2-d167426930e9)
+![](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/57507334-ff21-4c89-9ad2-d167426930e9)
 
-![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/ef16c66e-6b15-47bf-848c-5971e5a5a79f)
+![](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/ef16c66e-6b15-47bf-848c-5971e5a5a79f)
 
-![image](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/4102dbf2-c473-45ec-bb8f-e5f52c577b2a)
+![](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/4102dbf2-c473-45ec-bb8f-e5f52c577b2a)
+
+
+------------------------
+## Rm-skin
+Supports:
+- Play (5Keys, 7Keys, 9Keys)
+
+A simple dark skin inspired by by Retsukiya's "R-skin".
+
+Has customizable width/height of notes, size/color of bombs.
+
+Has a customizable threshold for displaying Fast/Slow (the interval in milliseconds within which Fast/Slow does not show).
+
+DL: https://github.com/gibgib1212/Rm-skin
+
+Video: https://youtu.be/UInLj27s08A?feature=shared
+
+![](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/c4aac4bf-84e6-43e9-a030-fbdc3b047b56)
+
+![](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/7dc926d0-3211-43a2-8a5b-5a7e5f30a6be)
+
+![](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/cca0bd16-89ec-4b2a-bc98-94c60ae08b4b)
+
+![](https://github.com/wcko87/beatoraja-english-guide/assets/27341392/c7f3555d-f337-434a-a4ee-f015071dbcf3)
+
 
 ------------------------
 ## GenericTheme
