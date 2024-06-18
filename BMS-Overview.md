@@ -23,7 +23,7 @@ While BMS is technically a file format, we sometimes just refer to the game as "
 
 BMS supports multiple play modes corresponding to the amount of keys, including:
 
-- **7Keys** (mechanics based on beatmania IIDX) - [[Video1]](https://youtu.be/haIretjlcXM) [[Video2]](https://youtu.be/EW4tv3mcQ-I) [[Video3]](https://youtu.be/fanVi1QTCVo)
+- **7Keys** (mechanics based on beatmania IIDX) - [[Video1]](https://youtu.be/uz58z3XN_RY) [[Video2]](https://youtu.be/EW4tv3mcQ-I) [[Video3]](https://youtu.be/fanVi1QTCVo)
 - **5Keys** (mechanics based on 5key beatmania)
 - **9Keys** (mechanics based on pop'n music. often we use the .pms extension for 9KEYS charts instead) - [[Video]](https://youtu.be/4XeD9QuLS9o)
 - **14Keys** (mechanics based on IIDX double play) - [[Video]](https://youtu.be/33LKGikfR7A?t=1941)
