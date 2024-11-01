@@ -68,10 +68,8 @@ You might want to set up beatoraja this way if you already have Java installed i
 Note: If you are on Mac/Linux, use `beatoraja-config.command` instead of `beatoraja-config.bat`.
 
 #### 1. Download 64-bit Java
-- Possible Java downloads (choose):
-   1. [Oracle Java](https://www.java.com/en/download/manual.jsp) (Note: Make sure you select a version marked as **64-bit**)
-   2. [Liberica OpenJDK](https://bell-sw.com/pages/downloads/) (Note: Make sure you select the **Full** version instead of Standard)
-- If you need more details, see: [Which version of Java should I download?](FAQ-and-Troubleshooting#which-version-of-java-should-i-download)
+- Recommended: [Liberica OpenJDK](https://bell-sw.com/pages/downloads/) (Note: Make sure you download the **Full** version instead of Standard)
+- For more details, see: [Which version of Java should I download?](FAQ-and-Troubleshooting#which-version-of-java-should-i-download)
 
 #### 2. Download beatoraja
 - [Download beatoraja from here](https://mocha-repository.info/download.php).
