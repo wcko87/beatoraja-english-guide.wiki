@@ -94,23 +94,17 @@ Therefore, if you are using `beatoraja-config.bat` to run beatoraja (which is re
 Note: Do not run beatoraja.jar directly by double-clicking it. It can run that way, but it is not recommended and also would skip the UTF-8 fix.
 
 ## Which version of Java should I download?
-There are two good options: Oracle Java and Liberica OpenJDK
+As of beatoraja 0.8.8, Java 17 and up is required. For older versions of beatoraja (0.8.7 and below), Java 8 can be used.
 
-We suggest Java 8, as it has JavaFX included. beatoraja is compiled with Java 8, though it can still work on later versions of Java as long as JavaFX is present.
+The best option for Java is [Liberica OpenJDK](https://bell-sw.com/pages/downloads/), as it comes with JavaFX included. JavaFX is required to run beatoraja. We suggest downloading the "Full JRE" for either Java 17 or Java 21.
+
+For older versions of beatoraja (0.8.7 and below), [Oracle Java](https://www.java.com/en/download/manual.jsp) was a possibility, but unfortunately Oracle Java does not come with JavaFX included for versions after Java 8.
 
 Note: It is possible to run beatoraja without installing Java to your PC. See: [Setting up beatoraja without installing Java](Home#setting-up-beatoraja-without-installing-java)
 
-### Option 1: Oracle Java
-Download From: https://www.java.com/en/download/manual.jsp
-- Note: Make sure you select a version marked as **64-bit**
-
-If you did not select a 64-bit version of Java, you will get the ["invalid maximum heap size"](https://github.com/wcko87/beatoraja-english-guide/wiki/FAQ-and-Troubleshooting#2-invalid-maximum-heap-size--xmx4g) error message when you run beatoraja.
-
-You can technically run beatoraja on 32-bit java. This can be done by removing the `-Xmx4g` flag from beatoraja-config.bat. However, this is not recommended as the `-Xmx4g` flag is what allows beatoraja to run with a memory cap of 4GB rather than the default 1GB cap.
-
-### Option 2: Liberica OpenJDK
-Download From: https://bell-sw.com/pages/downloads/
-- You might notice a few different options under "Package". You need to download a **Full* package, not the Standard package.
+### Option 1: Liberica OpenJDK
+Download From: https://bell-sw.com/pages/downloads/ (Java 17 or 21 recommended)
+- Before downloading, make sure you change the package from "Standard JDK" to either "Full JDK" or "Full JRE".
 - Recommendation for simplest setup: **Full JRE**, **Download MSI**.
 
 Note: If you downloaded Standard instead of Full, you will get the ["Could not find or load main class bms.player.beatoraja.MainLoader"](https://github.com/wcko87/beatoraja-english-guide/wiki/FAQ-and-Troubleshooting#4-error-could-not-find-or-load-main-class-bmsplayerbeatorajamainloader) error as JavaFX is not included with the Standard version.
@@ -144,6 +138,15 @@ How to configure the PATH environment variable:
 2. Now look for an environment variable named "Path". There should be one in the box for environment variables for your account and one in the box for environment variables for the system. Either works.
 3. Double-click the "Path" environment variable to open it. You should see a list of folders. Click new, and add your Java path (e.g. `D:\jre1.8.XXX\bin\`) to the list. Press Ok.
 4. Note that you will need to restart command prompt before changes will apply, if you are trying to type "java" into the command prompt.
+
+
+### Option 2: Oracle Java (For beatoraja 0.8.7 and below only)
+Download From: https://www.java.com/en/download/manual.jsp (Java 8)
+- Note: Make sure you select a version marked as **64-bit**
+
+If you did not select a 64-bit version of Java, you will get the ["invalid maximum heap size"](https://github.com/wcko87/beatoraja-english-guide/wiki/FAQ-and-Troubleshooting#2-invalid-maximum-heap-size--xmx4g) error message when you run beatoraja.
+
+You can technically run beatoraja on 32-bit java. This can be done by removing the `-Xmx4g` flag from beatoraja-config.bat. However, this is not recommended as the `-Xmx4g` flag is what allows beatoraja to run with a memory cap of 4GB rather than the default 1GB cap.
 
 ------------------------
 
