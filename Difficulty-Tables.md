@@ -99,7 +99,7 @@ The difficulty levels of the standard scales can be roughly divided into three b
 Difficulty tables are curated lists of "recommended" charts to play. These tables do not contain the charts or songs themselves. They are simply lists of charts (containing chart hashes so that the game can identify the charts).
 Charts in difficulty tables are listed by difficulty.
 
-An example of a well-known difficulty table is the [Insane scale](http://www.ribbit.xyz/bms/tables/insane.html), which divides charts into 25 levels, ★1 to ★25. For example, when we say a chart is ★10, it means it belongs to ★10 on the insane scale.
+An example of a well-known difficulty table is the [Insane scale](https://darksabun.github.io/table/archive/insane1), which divides charts into 25 levels, ★1 to ★25. For example, when we say a chart is ★10, it means it belongs to ★10 on the insane scale.
 
 After loading a difficulty table into your BMS player (e.g. beatoraja), you will be able to see the list of charts in-game, and can play the charts by selecting them from the table. However, you will need to have the songs/charts already downloaded (i.e. somewhere in your BMS folder) before you can play them. 
 See [downloading songs/charts](Downloading-Songs) for more information.
@@ -216,11 +216,12 @@ Covers levels in the range ★20 and up.
 # Popular Difficulty Tables
 
 This section contains a brief list of some of the more commonly-used tables. For a more extensive list of tables, please refer to:
-- [**Ribbit's list of difficulty tables**](http://www.ribbit.xyz/bms/tables/table_list.html)
-  - Contains most of the common / well-known tables.
+- [**DARKSABUN's list of difficulty tables**](https://darksabun.github.io/table/tablelist.html)
 - [**Hex's list of personal / sabun event tables**](https://bms.hexlataia.xyz/others/sabunlist.html)
-  - Many chart makers have their own personal table that lists their own works. This is a list of chart makers and their personal tables.
-  - This also lists tables corresponding to sabun events (e.g. by the BMS Chart Editors' Group).
+Note that not all tables in this list are popular/commonly played tables. Tables can also be created for other purposes, which are stated in these lists:
+- **General tables**: Difficulty tables that are made for common use.
+- **Sabun tables / Personal tables**: Personal table by a chart maker that showcases only their own charts.
+- **Event tables**: Table that showcases the charts coming from a specific BMS or sabun event.
 
 The Normal2, Insane2 and LN tables are included in beatoraja by default.
 
@@ -232,12 +233,12 @@ The Normal2, Insane2 and LN tables are included in beatoraja by default.
 ## Old Normal / Insane Tables
 These tables generally contains songs up to around 2013. There were a few songs from 2014-2016 that were added more recently, but they are few.
 
-### [Normal table (☆)](http://www.ribbit.xyz/bms/tables/normal.html)
+### [Normal table (☆)](https://darksabun.github.io/table/archive/normal1)
 - Levels rated from ☆1-☆12. Covers the "IIDX" level range.
 - ☆12 corresponds to the easiest 12s in IIDX. Anything harder than the easiest 12s is in the insane scale.
 - Called "通常難易度表" in game.
 
-### [Insane table (★)](http://www.ribbit.xyz/bms/tables/insane.html)
+### [Insane table (★)](https://darksabun.github.io/table/archive/insane1)
 - Levels rated from ★1-★25. These 25 levels subdivide the level "12" in the IIDX level range.
 - Called "発狂BMS難易度表" in game.
 
@@ -331,7 +332,7 @@ Modern difficulty table containing normal scale songs from the most recent event
 - Not to be confused with the Stella table. The Stella Uploader is not restricted to Stella-level charts. Stella charts are not necessarily on the Stella Uploader either. They are completely separate entities despite having similar names.
 
 ## Scratch Tables
-Scratch charts are charts where the [bulk of the difficulty comes from scratch](http://www.ribbit.xyz/bms/score/view?md5=5aedf9dc1425b691e779b4a7c90e77e1) (as opposed to dense notes).
+Scratch charts are charts where the [bulk of the difficulty comes from scratch](https://bms-score-viewer.pages.dev/view?md5=5aedf9dc1425b691e779b4a7c90e77e1) (as opposed to dense notes).
 
 ### [Scramble Table (RECOMMENDED)](https://egret9.github.io/Scramble/)
 - New scratch table set up by EGRET. containing many recent and high quality scratch charts/songs.
@@ -341,7 +342,7 @@ Scratch charts are charts where the [bulk of the difficulty comes from scratch](
 - For scratch charts.
 
 ## LN (Long Note) Tables
-LN charts focus primarily on [complex long note patterns](http://www.ribbit.xyz/bms/score/view?md5=7c1f3e46b2a3e66fab1b6af9c0f7cce1) rather than simply being dense in regular notes.
+LN charts focus primarily on [complex long note patterns](https://bms-score-viewer.pages.dev/view?md5=7c1f3e46b2a3e66fab1b6af9c0f7cce1) rather than simply being dense in regular notes.
 
 ### [Luminous (RECOMMENDED)](https://ladymade-star.github.io/luminous/table.html)
 - **NOTE:** This table is currently down, please use this [temporary mirror](https://wcko87.github.io/luminous-mirror/) in the meantime.
