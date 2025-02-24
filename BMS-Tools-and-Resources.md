@@ -59,10 +59,11 @@ Websites commonly used to host BMS events. Event venues manage the registration 
 ----------------
 # General BMS Tools and Resources
 
-### (Software) [BeMusicSeeker](https://tumblr.ribbit.xyz/search/bemusicseeker)
+### (Software) [BeMusicSeeker](https://github.com/SayakaIsBaka/BeMusicSeeker-installer)
 - Tool for managing your BMS collection.
 - BeMusicSeeker is required to play [difficulty tables](Difficulty-Tables) on Lunatic Rave 2. It is not required for beatoraja.
 - Successor to Glassist, a deprecated older tool for the same purpose.
+- Current mirror by SayakaIsBaka. Old dead link to BeMusicSeeker: [ribbit](https://tumblr.ribbit.xyz/search/bemusicseeker)
 
 ### (Website) [BMS Sabun Uploader](http://gnqg.rosx.net/upload/) and [Stella Uploader](https://stellabms.xyz/uploader)
 - When a [sabun](Downloading-Songs#downloading-songs-and-sabuns) (additional chart) for an existing BMS is made, it is typically uploaded (by the sabun maker) to one of the two sabun uploader websites. Consequently, these two websites are a good way to search for sabun charts.
@@ -73,9 +74,10 @@ Also see:
 - [Downloading Songs and Sabuns](Downloading-Songs#downloading-individual-songs)
 - [Making Charts](Making-Charts)
 
-### (Website) [Ribbit BMS Chart Viewer](http://www.ribbit.xyz/bms/score/)
-- Upload a BMS file to the chart viewer to display what the chart looks like ([Example](http://www.ribbit.xyz/bms/score/view?md5=d2e4d09325dd399236b95ae0024bf428)). The link can also be shared with others.
+### (Website) [Ribbit BMS Chart Viewer](https://bms-score-viewer.pages.dev/)
+- Upload a BMS file to the chart viewer to display what the chart looks like ([Example](https://bms-score-viewer.pages.dev/view?md5=d2e4d09325dd399236b95ae0024bf428)). The link can also be shared with others.
 - You can also search for charts on the website (if they have been indexed by the website).
+- Current mirror by SayakaIsBaka. Old dead link: [ribbit](http://www.ribbit.xyz/bms/score/)
 
 ### (Website) [BMS Search](http://bmssearch.net/))
 - Can be used to find/discover BMS songs by genre, artist etc.
@@ -108,8 +110,8 @@ See:
 - To register, an account on LR2IR or MinIR is required.
 - Registered users can also see their satellite/stella table clear progress and leaderboards on [Stellaway](https://stellabms.xyz/stellaway/st/lr2)
 
-### [Ribbit List of Difficulty Tables](http://www.ribbit.xyz/bms/tables/table_list.html)
-- A list of most of the common / well-known tables.
+### [DARKSABUN List of Difficulty Tables](https://darksabun.github.io/table/tablelist.html)
+- Filter by tag "General" for a list of most of the common / well-known tables.
 
 ### [Hex's BMS Tables](https://bms.hexlataia.xyz/)
 - Hex's personal website contains many useful difficulty tables, notably [Hex's Insane chart database](Difficulty-Tables#hexs-insane-chart-collections-recommended).
