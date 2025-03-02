@@ -218,6 +218,7 @@ Covers levels in the range ★20 and up.
 This section contains a brief list of some of the more commonly-used tables. For a more extensive list of tables, please refer to:
 - [**DARKSABUN's list of difficulty tables**](https://darksabun.github.io/table/tablelist.html)
 - [**Hex's list of personal / sabun event tables**](https://bms.hexlataia.xyz/others/sabunlist.html)
+
 Note that not all tables in this list are popular/commonly played tables. Tables can also be created for other purposes, which are stated in these lists:
 - **General tables**: Difficulty tables that are made for common use.
 - **Sabun tables / Personal tables**: Personal table by a chart maker that showcases only their own charts.
