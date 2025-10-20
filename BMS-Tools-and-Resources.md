@@ -194,7 +194,7 @@ The commonly used tools for charting are BMSE, iBMSC and uBMSC. uBMSC is superio
 These tools can be used to "watch" a BMS, but not play it. mBMplay is superior to the other two, although it lacks a pause button.
 - [uBMplay](http://ucn.tokonats.net/software/ubmplay/)
 - [BMIIDXView2015](http://www.charatsoft.com/software/bmview/index.html)
-- [mBMplay](https://misty.orz.hm/mbmplay.html)
+- [mBMplay](https://mistyblue.info/mbmplay.html)
 
 ## BMS Diff Tools
 ### (Software) [AnzuBMSDiff](http://yuinore.net/2015/12/difftool/)
