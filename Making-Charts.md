@@ -72,7 +72,7 @@ You can also opt to upload your charts elsewhere (e.g. your own personal website
 2. BMS Preview Tool (pick one)
     - [uBMplay](http://ucn.tokonats.net/archives/ubmplay/ubmplay_152.zip). Issue: Can be a pain to get working.
     - [BMIIDXView2015](http://www.charatsoft.com/software/bmview/index.html). Issue: Lacks a lot of features.
-    - [mBMplay](https://misty.orz.hm/mbmplay.html). Good features, but can be a little slow, and lacks the ability to pause.
+    - [mBMplay](https://mistyblue.info/mbmplay.html). Good features, but can be a little slow, and lacks the ability to pause.
 
 [uBMSC](https://github.com/zardoru/iBMSC/releases) is the recommended tool for making BMS charts. (there are older alternative editors like iBMSC and BMSE, but they are not recommended)
 
